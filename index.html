@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Webinář: AI Automatizace pro Váš Byznys</title>
+    <meta name="description" content="Naučte se využívat sílu AI automatizace k zefektivnění vašeho podnikání. Registrujte se na náš bezplatný webinář!">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1>Objevte Sílu AI Automatizace</h1>
+                    <p class="hero-subtitle">Transformujte svůj byznys pomocí umělé inteligence</p>
+                    <p class="hero-description">
+                        Připojte se k našemu <strong>bezplatnému webináři</strong> a naučte se, jak využít AI nástroje
+                        k automatizaci opakujících se úkolů, zvýšení produktivity a růstu vašeho podnikání.
+                    </p>
+                    <div class="webinar-details">
+                        <div class="detail-item">
+                            <svg class="icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"></path>
+                            </svg>
+                            <span><strong>Datum:</strong> 15. ledna 2026</span>
+                        </div>
+                        <div class="detail-item">
+                            <svg class="icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                            </svg>
+                            <span><strong>Čas:</strong> 18:00 - 19:30</span>
+                        </div>
+                        <div class="detail-item">
+                            <svg class="icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 12a9 9 0 01-9 9m9-9a9 9 0 00-9-9m9 9H3m9 9a9 9 0 01-9-9m9 9c1.657 0 3-4.03 3-9s-1.343-9-3-9m0 18c-1.657 0-3-4.03-3-9s1.343-9 3-9m-9 9a9 9 0 019-9"></path>
+                            </svg>
+                            <span><strong>Formát:</strong> Online (Zoom)</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="hero-form">
+                    <div class="form-card">
+                        <h2>Zaregistrujte se zdarma</h2>
+                        <p class="form-subtitle">Místa jsou omezená!</p>
+                        <form id="registrationForm">
+                            <div class="form-group">
+                                <label for="name">Jméno a příjmení *</label>
+                                <input type="text" id="name" name="name" required placeholder="Jan Novák">
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Email *</label>
+                                <input type="email" id="email" name="email" required placeholder="jan.novak@email.cz">
+                            </div>
+                            <div class="form-group">
+                                <label for="company">Společnost</label>
+                                <input type="text" id="company" name="company" placeholder="Vaše firma s.r.o.">
+                            </div>
+                            <div class="form-group">
+                                <label for="position">Pozice</label>
+                                <select id="position" name="position">
+                                    <option value="">Vyberte pozici</option>
+                                    <option value="owner">Majitel/CEO</option>
+                                    <option value="manager">Manažer</option>
+                                    <option value="developer">Vývojář</option>
+                                    <option value="marketing">Marketing</option>
+                                    <option value="sales">Prodej</option>
+                                    <option value="other">Jiné</option>
+                                </select>
+                            </div>
+                            <div class="form-group checkbox-group">
+                                <label class="checkbox-label">
+                                    <input type="checkbox" id="gdpr" name="gdpr" required>
+                                    <span>Souhlasím se <a href="#" target="_blank">zpracováním osobních údajů</a> *</span>
+                                </label>
+                            </div>
+                            <button type="submit" class="btn-primary">
+                                <span class="btn-text">Rezervovat místo</span>
+                                <svg class="btn-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path>
+                                </svg>
+                            </button>
+                        </form>
+                        <div id="successMessage" class="success-message" style="display: none;">
+                            <svg class="success-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                            </svg>
+                            <h3>Děkujeme za registraci!</h3>
+                            <p>Potvrzení a přihlašovací údaje jsme vám poslali na email.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Benefits Section -->
+    <section class="benefits">
+        <div class="container">
+            <h2 class="section-title">Co se naučíte</h2>
+            <div class="benefits-grid">
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path>
+                        </svg>
+                    </div>
+                    <h3>Automatizace procesů</h3>
+                    <p>Naučte se identifikovat a automatizovat opakující se úkoly pomocí AI nástrojů</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z"></path>
+                        </svg>
+                    </div>
+                    <h3>Praktické AI nástroje</h3>
+                    <p>Objevte nejlepší AI platformy a nástroje pro váš byznys</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6"></path>
+                        </svg>
+                    </div>
+                    <h3>Zvýšení produktivity</h3>
+                    <p>Strategie pro efektivnější práci a úsporu času až 40%</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                        </svg>
+                    </div>
+                    <h3>ROI a úspory nákladů</h3>
+                    <p>Jak měřit návratnost investice do AI automatizace</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Speaker Section -->
+    <section class="speaker">
+        <div class="container">
+            <h2 class="section-title">Váš lektor</h2>
+            <div class="speaker-card">
+                <div class="speaker-image">
+                    <div class="avatar-placeholder">
+                        <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z"></path>
+                        </svg>
+                    </div>
+                </div>
+                <div class="speaker-info">
+                    <h3>Ing. Petra Nováková</h3>
+                    <p class="speaker-title">AI Konzultantka & Expertka na automatizaci</p>
+                    <p class="speaker-bio">
+                        Petra má více než 10 let zkušeností v oblasti digitální transformace a AI.
+                        Pomohla desítkám českých firem implementovat AI řešení, která ušetřila miliony korun
+                        a tisíce hodin práce. Jako certifikovaná lektorka školila stovky profesionálů
+                        v oblasti umělé inteligence a automatizace.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq">
+        <div class="container">
+            <h2 class="section-title">Často kladené otázky</h2>
+            <div class="faq-list">
+                <div class="faq-item">
+                    <h3>Je webinář opravdu zdarma?</h3>
+                    <p>Ano, webinář je zcela zdarma. Naším cílem je sdílet znalosti a pomoci co největšímu počtu firem objevit potenciál AI.</p>
+                </div>
+                <div class="faq-item">
+                    <h3>Budou k dispozici záznamy?</h3>
+                    <p>Ano, všichni registrovaní účastníci obdrží odkaz na záznam webináře do 24 hodin po jeho skončení.</p>
+                </div>
+                <div class="faq-item">
+                    <h3>Potřebuji technické znalosti?</h3>
+                    <p>Ne, webinář je přístupný i pro začátečníky. Vše vysvětlíme srozumitelně s praktickými příklady.</p>
+                </div>
+                <div class="faq-item">
+                    <h3>Mohu se ptát během webináře?</h3>
+                    <p>Určitě! Poslední část webináře je vyhrazena pro Q&A, kde rádi odpovíme na všechny vaše otázky.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta">
+        <div class="container">
+            <h2>Nezmeškejte tuto příležitost!</h2>
+            <p>Registrujte se ještě dnes a staňte se součástí AI revoluce</p>
+            <a href="#" class="btn-secondary" onclick="scrollToForm(event)">Zaregistrovat se nyní</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 AI Automatizace. Všechna práva vyhrazena.</p>
+            <div class="footer-links">
+                <a href="#">Ochrana osobních údajů</a>
+                <a href="#">Podmínky použití</a>
+                <a href="#">Kontakt</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
